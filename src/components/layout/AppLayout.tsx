@@ -57,7 +57,6 @@ export function AppLayout() {
   )
   const searchRef = useRef<HTMLInputElement>(null)
   const { ref: avatarGazeRef } = useGaze({ travel: 3, lookAt: 'pointer' })
-  const { ref: logoGazeRef } = useGaze({ travel: 3, lookAt: 'pointer' })
 
   const displayName = user?.name || user?.username || 'Admin'
 
@@ -100,12 +99,11 @@ export function AppLayout() {
         {/* Brand Logo */}
         <div className="flex items-center justify-between px-4 py-4">
           <div className="flex items-center gap-2.5">
-            <div className="size-8 shrink-0 [&>*]:block [&>*]:size-full">
-              <Blobatar
-                ref={logoGazeRef}
-                name="ML"
-                size={32}
-                animate="always"
+            <div className="flex size-9 shrink-0 items-center justify-center rounded-xl border border-sidebar-border bg-white/95 p-1 shadow-xs dark:bg-white/90">
+              <img
+                src="/logo.png"
+                alt="Mac Lead CRM logo"
+                className="size-full object-contain"
               />
             </div>
             <div className="leading-tight">

@@ -348,7 +348,7 @@ export function ReportsPage() {
           <div className="flex w-full min-w-0 flex-wrap items-center gap-2 text-xs sm:w-auto sm:justify-end">
             <span className="inline-flex min-w-0 max-w-full items-center gap-1.5 rounded-full bg-brand-soft px-3 py-1 font-medium text-primary">
               <Calendar className="size-3.5" />
-              <span className="truncate">
+              <span className="truncate tabular-nums">
                 {formatExportDate(fromDate)} — {formatExportDate(toDate)}
               </span>
             </span>
@@ -433,7 +433,9 @@ export function ReportsPage() {
                       <p className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
                         Lead Date
                       </p>
-                      <p className="truncate font-medium">{formatExportDate(lead.lead_date)}</p>
+                      <p className="truncate font-medium tabular-nums">
+                        {formatExportDate(lead.lead_date)}
+                      </p>
                     </div>
                     <div className="col-span-2 min-w-0">
                       <p className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
@@ -546,7 +548,7 @@ export function ReportsPage() {
                       <TableCell className="truncate text-xs whitespace-nowrap text-muted-foreground">
                         {formatProjectTimeline(lead.start_your_project)}
                       </TableCell>
-                      <TableCell className="text-xs whitespace-nowrap text-muted-foreground">
+                      <TableCell className="text-xs whitespace-nowrap text-muted-foreground tabular-nums">
                         <span className="inline-flex items-center gap-1.5">
                           <Calendar className="size-3.5 text-muted-foreground" />
                           {formatExportDate(lead.lead_date)}

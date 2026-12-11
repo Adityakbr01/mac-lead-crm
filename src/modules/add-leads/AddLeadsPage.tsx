@@ -611,7 +611,7 @@ export function AddLeadsPage() {
                               {lead.phone_number}
                             </span>
                           </p>
-                          <p className="flex items-center gap-1.5 text-[11px] text-muted-foreground">
+                          <p className="flex items-center gap-1.5 text-[11px] text-muted-foreground tabular-nums">
                             <Calendar className="size-3 shrink-0" />
                             <span>{formatDateDDMMYYYY(lead.lead_date)}</span>
                           </p>

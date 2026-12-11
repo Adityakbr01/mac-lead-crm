@@ -127,7 +127,7 @@ export function LeadKanbanBoard({
 
                     <div className="flex flex-wrap items-center justify-between gap-1.5 border-t border-border pt-2">
                       <PlatformBadge platform={lead.platform} />
-                      <span className="inline-flex items-center gap-1 text-[11px] text-muted-foreground">
+                      <span className="inline-flex items-center gap-1 text-[11px] text-muted-foreground tabular-nums">
                         <Calendar className="size-3" />
                         {formatDateDDMMYYYY(lead.lead_date)}
                       </span>

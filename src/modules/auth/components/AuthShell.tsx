@@ -72,8 +72,12 @@ function AuthShowcase() {
 
       <div className="relative flex h-full flex-col p-5 sm:p-7 lg:p-10 xl:p-12">
         <div className="flex items-center gap-3">
-          <span className="flex size-11 items-center justify-center rounded-2xl bg-white text-sm font-extrabold tracking-tight text-stone-900 shadow-lg shadow-black/25">
-            ML
+          <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-white p-1.5 shadow-lg shadow-black/25">
+            <img
+              src="/logo.png"
+              alt="Mac Lead CRM logo"
+              className="size-full object-contain"
+            />
           </span>
           <div>
             <p className="text-sm font-semibold tracking-tight text-white">

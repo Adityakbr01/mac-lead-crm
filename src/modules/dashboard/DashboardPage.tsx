@@ -453,7 +453,7 @@ export function DashboardPage() {
                     <div className="flex items-center justify-between pt-1">
                       <div className="flex items-center gap-2">
                         <PlatformBadge platform={lead.platform} />
-                        <span className="inline-flex items-center gap-1 text-xs text-muted-foreground">
+                        <span className="inline-flex items-center gap-1 text-xs text-muted-foreground tabular-nums">
                           <Calendar className="size-3" />
                           {formatDateDDMMYYYY(lead.lead_date)}
                         </span>
@@ -537,7 +537,7 @@ export function DashboardPage() {
                             subStatus={lead.status_sub_name}
                           />
                         </TableCell>
-                        <TableCell className="text-xs whitespace-nowrap text-muted-foreground">
+                        <TableCell className="text-xs whitespace-nowrap text-muted-foreground tabular-nums">
                           <span className="inline-flex items-center gap-1.5">
                             <Calendar className="size-3.5 text-muted-foreground" />
                             {formatDateDDMMYYYY(lead.lead_date)}

@@ -618,7 +618,7 @@ export function AllLeadsPage() {
                       </div>
 
                       <div className="flex items-center justify-between pt-1">
-                        <span className="inline-flex items-center gap-1 text-xs text-muted-foreground">
+                        <span className="inline-flex items-center gap-1 text-xs text-muted-foreground tabular-nums">
                           <Calendar className="size-3" />
                           {formatDateDDMMYYYY(lead.lead_date)}
                         </span>
@@ -762,7 +762,7 @@ export function AllLeadsPage() {
                             </TableCell>
                           ) : null}
                           {visibleCols.leadDate ? (
-                            <TableCell className="whitespace-nowrap text-muted-foreground">
+                            <TableCell className="whitespace-nowrap text-muted-foreground tabular-nums">
                               <span className="inline-flex items-center gap-1">
                                 <Calendar className="size-3 shrink-0 text-muted-foreground" />
                                 {formatDateDDMMYYYY(lead.lead_date)}

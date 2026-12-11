@@ -129,7 +129,7 @@ export function LeadDetailDialog({
               />
             ) : null}
           </DialogTitle>
-          <DialogDescription className="text-xs">
+          <DialogDescription className="text-xs tabular-nums">
             Lead #{leadId} • Created {formatDateDDMMYYYY(lead?.lead_date)}
           </DialogDescription>
         </DialogHeader>
@@ -417,7 +417,7 @@ export function LeadDetailDialog({
                                     status={entry.status}
                                     subStatus={entry.subStatus || undefined}
                                   />
-                                  <span className="inline-flex items-center gap-1 text-[10px] font-medium text-muted-foreground">
+                                  <span className="inline-flex items-center gap-1 text-[10px] font-medium text-muted-foreground tabular-nums">
                                     <Clock className="size-2.5 shrink-0" />
                                     {entry.dateTime}
                                   </span>
@@ -450,7 +450,7 @@ export function LeadDetailDialog({
                           <p className="font-semibold text-foreground">
                             Lead Created
                           </p>
-                          <span className="inline-flex items-center gap-1 text-[10px] font-medium text-muted-foreground">
+                          <span className="inline-flex items-center gap-1 text-[10px] font-medium text-muted-foreground tabular-nums">
                             <Calendar className="size-2.5 shrink-0 text-primary/70" />
                             {formatDateDDMMYYYY(lead.lead_date)}
                           </span>
